@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# Design preview
+Sitemap: https://rgwebd.github.io/deckdocks-fast-demo-preview/sitemap.xml

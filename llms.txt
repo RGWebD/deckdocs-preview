@@ -1,0 +1,16 @@
+# Deck-Docs (Deck-Docks LLC)
+> Boat docks, boat lifts, decks, patios and boardwalks: build, repair, resize and refinish. Chuluota, FL, serving Orlando, Cocoa, Melbourne and Central Florida.
+
+Phone: (321) 794-3325 (321-794-DECK)
+Email: deckdocs911@gmail.com
+Google rating: 4.9 from 34 reviews
+
+## Pages
+- [Home](https://rgwebd.github.io/deckdocks-fast-demo-preview/)
+- [Docks & Boat Lifts](https://rgwebd.github.io/deckdocks-fast-demo-preview/docks.html)
+- [Decks & Patios](https://rgwebd.github.io/deckdocks-fast-demo-preview/decks.html)
+- [Repair & Refinish](https://rgwebd.github.io/deckdocks-fast-demo-preview/repair.html)
+- [About](https://rgwebd.github.io/deckdocks-fast-demo-preview/about.html)
+- [Gallery](https://rgwebd.github.io/deckdocks-fast-demo-preview/gallery.html)
+- [Reviews](https://rgwebd.github.io/deckdocks-fast-demo-preview/reviews.html)
+- [Contact](https://rgwebd.github.io/deckdocks-fast-demo-preview/contact.html)
